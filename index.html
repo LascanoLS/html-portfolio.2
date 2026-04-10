@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - José Ángel Luna Segoviano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar" id="nav">
+        <h1 class="logo">José Ángel Luna Segoviano</h1>
+
+        <span class="menu-btn" onclick="document.getElementById('nav').classList.toggle('active')">☰</span>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="curriculum.html">Currículum</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content animate-fade">
+        <img src="./img/Foto de perfil.png" class="foto-perfil" alt="Foto de José Ángel">
+        <h2>Hola, soy José Ángel</h2>
+        <p>Estudiante de programación, desarrollador básico y curioso por la tecnología. Me encanta aprender creando cosas sencillas pero funcionales.</p>
+    </div>
+</section>
+
+<section id="proyectos" class="section">
+    <h2 class="animate-up">Proyectos</h2>
+
+    <div class="grid">
+        <div class="card animate-up">
+            <h3>Calculadora</h3>
+            <p>Realiza operaciones simples con React.</p>
+        </div>
+
+        <div class="card animate-up">
+            <h3>Una galería para Mama</h3>
+            <p>Una galería sencilla para mostrar fotos de mi mamá y música.</p>
+        </div>
+
+        <div class="card animate-up">
+            <h3>Página para de feliz cumpleaños</h3>
+            <p>Una página web con animaciones y mensajes de felicitación.</p>
+        </div>
+    </div>
+</section>
+
+<section id="sobre-mi" class="section">
+    <h2 class="animate-up">Sobre mí</h2>
+    <p class="animate-up">Me gusta la programación, el desarrollo web y aprender con proyectos prácticos. Disfruto escuchar rock folklórico al caminar o descansar.</p>
+</section>
+
+<section id="contacto" class="section">
+    <h2 class="animate-up">Contacto</h2>
+    <p class="animate-up">Puedes escribirme aquí:</p>
+    <a class="btn animate-fade" href="mailto:joseangel@example.com">Enviar correo</a>
+</section>
+
+<footer>
+    <p>© 2026 - José Ángel Luna Segoviano</p>
+</footer>
+
+</body>
+</html>
